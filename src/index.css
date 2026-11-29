@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --kp-teal: #0f5c5c;
+  --kp-teal-dark: #0a3d3d;
+  --kp-marigold: #f4a900;
+  --kp-marigold-soft: #fff1c2;
+  --kp-vermilion: #d9381e;
+  --kp-cream: #fff8ec;
+  --kp-ink: #1b1f22;
+  --kp-muted: #4b5563;
+  --kp-green-bg: #dcfce7;
+  --kp-green-text: #15803d;
+  --kp-yellow-bg: #fef3c7;
+  --kp-yellow-text: #b45309;
+  --kp-red-bg: #fee2e2;
+  --kp-red-text: #b91c1c;
+}
+
+html {
+  font-size: 18px;
+}
+
+body {
+  background-color: var(--kp-cream);
+  color: var(--kp-ink);
+  font-family: 'Segoe UI', Tahoma, 'Noto Sans Arabic', Arial, sans-serif;
+  line-height: 1.55;
+  margin: 0;
+  min-height: 100dvh;
+}
+
+html[dir="rtl"] body {
+  line-height: 1.75;
+}
+
+/* Truck-art / rickshaw geometric border strip */
+.truck-art-strip {
+  height: 10px;
+  width: 100%;
+  background: repeating-linear-gradient(
+    90deg,
+    #0f5c5c 0 18px,
+    #f4a900 18px 36px,
+    #d9381e 36px 54px,
+    #fff8ec 54px 62px
+  );
+}
+
+.truck-art-card {
+  background-color: #ffffff;
+  border: 2px solid #0f5c5c;
+  box-shadow: 0 4px 0 #0a3d3d;
+}
+
+.truck-art-diamond-border {
+  background-image:
+    linear-gradient(135deg, #f4a900 25%, transparent 25%),
+    linear-gradient(225deg, #d9381e 25%, transparent 25%),
+    linear-gradient(45deg, #0f5c5c 25%, transparent 25%),
+    linear-gradient(315deg, #f4a900 25%, #fff8ec 25%);
+  background-position: 12px 0, 12px 0, 0 0, 0 0;
+  background-size: 24px 24px;
+  background-repeat: repeat-x;
+}
+
+/* Minimum 56px accessible tap targets */
+.tap-target {
+  min-height: 56px;
+  min-width: 56px;
+}

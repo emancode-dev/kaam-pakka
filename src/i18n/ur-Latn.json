@@ -1,0 +1,85 @@
+{
+  "app": {
+    "name": "Kaam Pakka",
+    "tagline": "Saaf muahida, haazri aur pakki mazdoori",
+    "readAloud": "Sunein",
+    "stopReading": "Rokein",
+    "speechUnsupported": "Is browser mein aawaz se sunne ki sahulat mojood nahi hai.",
+    "switchLanguage": "Zaban",
+    "loading": "Load ho raha hai, intezar karein...",
+    "errorTitle": "Kuch ghalat ho gaya",
+    "errorMessage": "Apna internet check karein aur dobara koshish karein.",
+    "retry": "Dobara Koshish",
+    "emptyTitle": "Abhi yahan kuch nahi hai",
+    "supabasePending": "Live data ke liye .env file mein Supabase keys dalein."
+  },
+  "nav": {
+    "home": "Home",
+    "jobs": "Kaam",
+    "myWork": "Mera Kaam",
+    "khata": "Khata",
+    "profile": "Profile"
+  },
+  "languages": {
+    "ur": "اردو",
+    "en": "English",
+    "urLatn": "Roman"
+  },
+  "categories": {
+    "title": "Kaam ki Qisam Chunein",
+    "maid": { "ur": "ماسی / صفائی", "en": "Maid / Cleaning" },
+    "cook": { "ur": "باورچی", "en": "Cook" },
+    "babysitter": { "ur": "بچوں کی دیکھ بھال", "en": "Babysitter" },
+    "tutor": { "ur": "ہوم ٹیوٹر", "en": "Home Tutor" },
+    "driver": { "ur": "ڈرائیور", "en": "Driver" },
+    "rider": { "ur": "ڈیلیوری رائیڈر", "en": "Delivery Rider" },
+    "mistri": { "ur": "مستری / پلمبر / بجلی", "en": "Mistri / Plumber" },
+    "labourer": { "ur": "مزدور", "en": "Labourer" }
+  },
+  "status": {
+    "good": "Adaigi Mukammal",
+    "dueSoon": "Adaigi Qareeb Hai",
+    "overdue": "Takheer / Masla"
+  },
+  "pages": {
+    "home": {
+      "title": "Assalam-o-Alaikum!",
+      "subtitle": "Bharose wala kaam ya karigar dhoondein, saaf likha hua muahida karein aur khata mehfooz rakhein.",
+      "postJob": "Kaam Lagwayein",
+      "findWork": "Kaam Talash Karein",
+      "readSummary": "Assalam-o-Alaikum. Kaam Pakka mein khush aamdeed. Kaam lagwane ya dhondne ke liye neeche diye gaye button chunein."
+    },
+    "jobs": {
+      "title": "Kaam",
+      "subtitle": "Sirf 3 asaan steps mein apne qareeb kaam dekhein aur apply karein.",
+      "empty": "Abhi koi kaam post nahi hua. Naye kaam yahan nazar aayenge.",
+      "readSummary": "Kaam ka safha. Yahan aap mojood kaam dekh kar 3 asaan steps mein apply kar sakte hain."
+    },
+    "myWork": {
+      "title": "Mera Kaam",
+      "subtitle": "Aap ke jari muahide, rozana haazri aur kaam ki surat-e-haal.",
+      "empty": "Abhi aap ka koi jari muahida nahi hai.",
+      "readSummary": "Mera Kaam ka safha. Yahan aap apne muahide aur rozana haazri dekh sakte hain."
+    },
+    "khata": {
+      "title": "Khata",
+      "subtitle": "Tankhwah, advance aur adaigi ki tareekh saaf taur par dekhein.",
+      "empty": "Abhi khate mein koi entry nahi hai.",
+      "readSummary": "Khata ka safha. Hara matlab adaigi mukammal, peela matlab tareekh qareeb, aur laal matlab masla ya takheer."
+    },
+    "profile": {
+      "title": "Profile",
+      "subtitle": "Aap ka account, zaban ki setting aur bharose ki maloomat.",
+      "goToLogin": "Login / Naya Account",
+      "readSummary": "Profile ka safha. Yahan se aap zaban badal sakte hain aur login kar sakte hain."
+    },
+    "login": {
+      "title": "Kaam Pakka mein Login Karein",
+      "subtitle": "Workers aur maalkaan ke liye asaan login (sirf 18 saal ya us se zyada umar).",
+      "ageConfirm": "Main tasdeeq karta/karti hoon ke meri umar 18 saal ya us se zyada hai.",
+      "placeholderNote": "Login screen tayyar hai. Agle step mein Supabase Auth jora jaye ga.",
+      "backHome": "Home par Wapis",
+      "readSummary": "Login screen. Kaam Pakka par sirf 18 saal ya us se zyada umar ke log account bana sakte hain."
+    }
+  }
+}

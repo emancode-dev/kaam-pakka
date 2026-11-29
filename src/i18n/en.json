@@ -1,0 +1,85 @@
+{
+  "app": {
+    "name": "Kaam Pakka",
+    "tagline": "Clear agreements, attendance & fair pay",
+    "readAloud": "Listen",
+    "stopReading": "Stop",
+    "speechUnsupported": "Voice read-aloud is not supported on this browser.",
+    "switchLanguage": "Language",
+    "loading": "Loading, please wait...",
+    "errorTitle": "Something went wrong",
+    "errorMessage": "Please check your internet and try again.",
+    "retry": "Try Again",
+    "emptyTitle": "Nothing here yet",
+    "supabasePending": "Connect your Supabase project in .env to enable live data."
+  },
+  "nav": {
+    "home": "Home",
+    "jobs": "Jobs",
+    "myWork": "My Work",
+    "khata": "Khata",
+    "profile": "Profile"
+  },
+  "languages": {
+    "ur": "اردو",
+    "en": "English",
+    "urLatn": "Roman"
+  },
+  "categories": {
+    "title": "Choose Work Type",
+    "maid": { "ur": "ماسی / صفائی", "en": "Maid / Cleaning" },
+    "cook": { "ur": "باورچی", "en": "Cook" },
+    "babysitter": { "ur": "بچوں کی دیکھ بھال", "en": "Babysitter" },
+    "tutor": { "ur": "ہوم ٹیوٹر", "en": "Home Tutor" },
+    "driver": { "ur": "ڈرائیور", "en": "Driver" },
+    "rider": { "ur": "ڈیلیوری رائیڈر", "en": "Delivery Rider" },
+    "mistri": { "ur": "مستری / پلمبر / بجلی", "en": "Mistri / Plumber" },
+    "labourer": { "ur": "مزدور", "en": "Labourer" }
+  },
+  "status": {
+    "good": "Paid / Clear",
+    "dueSoon": "Due Soon",
+    "overdue": "Overdue / Issue"
+  },
+  "pages": {
+    "home": {
+      "title": "Assalam-o-Alaikum!",
+      "subtitle": "Find trusted work or workers, write a clear agreement, and keep your khata safe.",
+      "postJob": "Post a Job",
+      "findWork": "Find Work",
+      "readSummary": "Assalam-o-Alaikum. Welcome to Kaam Pakka. Tap Post a Job to hire, or choose a category tile below to find work."
+    },
+    "jobs": {
+      "title": "Jobs",
+      "subtitle": "Browse open work near you in 3 easy taps.",
+      "empty": "No jobs posted yet. Jobs will appear here once connected.",
+      "readSummary": "Jobs screen. Here you will browse available jobs and apply in three simple taps."
+    },
+    "myWork": {
+      "title": "My Work",
+      "subtitle": "Your active agreements, daily attendance, and work status.",
+      "empty": "You have no active agreements yet.",
+      "readSummary": "My Work screen. Here you can view your active written agreements and mark daily attendance."
+    },
+    "khata": {
+      "title": "Khata",
+      "subtitle": "Track salary, advances, and payment due dates clearly.",
+      "empty": "No khata entries yet. Payments and advances will appear here.",
+      "readSummary": "Khata screen. Green means paid, yellow means due soon, and red means overdue or problem."
+    },
+    "profile": {
+      "title": "Profile",
+      "subtitle": "Your account, language choice, and trust details.",
+      "goToLogin": "Sign In / Create Account",
+      "readSummary": "Profile screen. Manage your language, account settings, and sign in."
+    },
+    "login": {
+      "title": "Sign In to Kaam Pakka",
+      "subtitle": "Safe, simple login for workers and employers (18+ only).",
+      "ageConfirm": "I confirm I am 18 years or older.",
+      "placeholderNote": "Login screen is ready. Supabase Auth will be connected next.",
+      "backHome": "Back to Home",
+      "readSummary": "Login screen. Only people aged 18 or older can create an account on Kaam Pakka."
+    }
+  }
+}
